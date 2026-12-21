@@ -1,5 +1,5 @@
 // Service worker Sport & Santé : réseau d'abord, cache en secours hors-ligne.
-const CACHE = "sport-sante-2026-12-20.3";
+const CACHE = "sport-sante-2026-12-21.1";
 self.addEventListener("install", e => { self.skipWaiting(); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
